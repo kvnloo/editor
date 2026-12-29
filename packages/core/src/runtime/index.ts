@@ -2,6 +2,11 @@ export type { AgentHostRuntime } from '../agent-operations/apply-outcome'
 export { isNamedRoom } from '../lib/authored-surface'
 export { withYieldingRooms } from '../lib/room-zone-adoption'
 export { isSettlingDocument, runSettlingDocument } from '../store/document-settling'
+export {
+  collectSceneStoreAssetReferences,
+  collectTemporalAssetReferences,
+  type TemporalAssetReferenceSource,
+} from '../store/asset-history-references'
 export type { SceneCommit, SceneCommitListener, SceneSnapshot } from '../store/history-control'
 export {
   createSceneEnvironment,
